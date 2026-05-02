@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>لـ حبيبتي ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Cairo', sans-serif;
+    text-align: center;
+}
+
+/* الصفحة الأولى */
+.page1 {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: linear-gradient(45deg, #ff4d6d, #ff99ac);
+    color: white;
+}
+
+button {
+    padding: 15px 35px;
+    font-size: 22px;
+    border: none;
+    border-radius: 12px;
+    background: white;
+    color: #ff4d6d;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.1);
+    background: #ff4d6d;
+    color: white;
+}
+
+.message {
+    margin-top: 25px;
+    font-size: 26px;
+    display: none;
+    animation: fadeIn 1.5s ease;
+}
+
+/* الصفحة التانية */
+.page2 {
+    display: none;
+    height: 100vh;
+    background: pink;
+    color: #333;
+    padding-top: 40px;
+    animation: fadeIn 2s ease;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+/* صورة */
+img {
+    width: 260px;
+    border-radius: 20px;
+    margin: 20px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+}
+
+/* صوت */
+audio {
+    margin-top: 20px;
+}
+
+/* أنيميشن */
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- الصفحة الأولى -->
+<div class="page1" id="page1">
+    <button onclick="startLove()">اضغط هنا 💖</button>
+
+    <div class="message" id="msg">
+        حبيبتي يا ملوكتي ❤️<br>
+        بموت فيك 😍<br>
+        ويا رب تخفي جنان وتبطلي تعصبيني 😂💔
+    </div>
+</div>
+
+<!-- الصفحة التانية -->
+<div class="page2" id="page2">
+    <h1>بموتفيك ❤️</h1>
+
+    <!-- الصورة -->
+    <img src="mmm.jpg" alt="love">
+
+    <!-- الأغنية -->
+    <br>
+    <audio controls autoplay loop>
+        <source src="song.mp3" type="audio/mpeg">
+        متصفحك لا يدعم تشغيل الصوت
+    </audio>
+</div>
+
+<script>
+function startLove() {
+    let msg = document.getElementById("msg");
+    msg.style.display = "block";
+
+    setTimeout(() => {
+        document.getElementById("page1").style.display = "none";
+        document.getElementById("page2").style.display = "block";
+    }, 3000);
+}
+</script>
+
+</body>
+</html>
